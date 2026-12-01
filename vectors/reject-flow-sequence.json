@@ -1,0 +1,15 @@
+{
+  "id": "reject-flow-sequence",
+  "description": "Flow sequence",
+  "frontmatter": "tags: [a, b]\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "tags": [
+      "a",
+      "b"
+    ]
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
