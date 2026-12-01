@@ -1,0 +1,15 @@
+{
+  "id": "reject-sequence-same-indent",
+  "description": "Block sequence at the key's own indentation",
+  "frontmatter": "tags:\n- a\n- b\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "tags": [
+      "a",
+      "b"
+    ]
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
