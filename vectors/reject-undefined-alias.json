@@ -1,0 +1,9 @@
+{
+  "id": "reject-undefined-alias",
+  "description": "Alias with no anchor (invalid in both)",
+  "frontmatter": "x: *foo\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "reject",
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
