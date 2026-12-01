@@ -1,0 +1,15 @@
+{
+  "id": "double-quoted-escapes",
+  "description": "Double-quoted escapes \\n, \\\", and \\\\",
+  "frontmatter": "msg: \"a\\nb \\\"q\\\" \\\\\"\n",
+  "verdict": "accept",
+  "expected": {
+    "msg": "a\nb \"q\" \\"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "msg": "a\nb \"q\" \\"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
