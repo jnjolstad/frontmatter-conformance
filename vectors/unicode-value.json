@@ -1,0 +1,15 @@
+{
+  "id": "unicode-value",
+  "description": "Non-ASCII plain value",
+  "frontmatter": "title: Café – naïve\n",
+  "verdict": "accept",
+  "expected": {
+    "title": "Café – naïve"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "title": "Café – naïve"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
