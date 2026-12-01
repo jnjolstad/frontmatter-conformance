@@ -1,0 +1,17 @@
+{
+  "id": "key-hyphen-underscore",
+  "description": "Bare keys may contain - and _",
+  "frontmatter": "allowed-tools: x\nmy_key: y\n",
+  "verdict": "accept",
+  "expected": {
+    "allowed-tools": "x",
+    "my_key": "y"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "allowed-tools": "x",
+    "my_key": "y"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
