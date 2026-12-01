@@ -1,0 +1,9 @@
+{
+  "id": "reject-mapping-indicator-in-plain",
+  "description": "Plain value containing ': ' (invalid in both)",
+  "frontmatter": "description: Use when: thing happens\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "reject",
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
