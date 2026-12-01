@@ -1,0 +1,15 @@
+{
+  "id": "dash-prefix-value",
+  "description": "Plain value may start with - when not '- '",
+  "frontmatter": "x: -foo\n",
+  "verdict": "accept",
+  "expected": {
+    "x": "-foo"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "x": "-foo"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
