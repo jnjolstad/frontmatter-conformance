@@ -1,0 +1,9 @@
+{
+  "id": "reject-unterminated-quote",
+  "description": "Unterminated double quote (invalid in both)",
+  "frontmatter": "x: \"abc\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "reject",
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
