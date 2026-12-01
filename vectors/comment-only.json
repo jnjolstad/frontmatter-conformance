@@ -1,0 +1,11 @@
+{
+  "id": "comment-only",
+  "description": "Comment-only frontmatter is an empty mapping in the subset",
+  "frontmatter": "# just a comment\n",
+  "verdict": "accept",
+  "expected": {},
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": null,
+  "oracle_policy": "divergent",
+  "divergence": "value_differs"
+}
