@@ -1,0 +1,12 @@
+{
+  "id": "reject-complex-key",
+  "description": "Explicit complex key",
+  "frontmatter": "? a\n: b\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "a": "b"
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
