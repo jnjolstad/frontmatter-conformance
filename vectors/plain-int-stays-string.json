@@ -1,0 +1,15 @@
+{
+  "id": "plain-int-stays-string",
+  "description": "Bare int stays a string",
+  "frontmatter": "count: 3\n",
+  "verdict": "accept",
+  "expected": {
+    "count": "3"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "count": 3
+  },
+  "oracle_policy": "divergent",
+  "divergence": "value_differs"
+}
