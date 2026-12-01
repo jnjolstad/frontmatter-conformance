@@ -1,0 +1,15 @@
+{
+  "id": "single-quoted-doubled-quote",
+  "description": "Doubled single quote is one quote",
+  "frontmatter": "title: 'it''s here'\n",
+  "verdict": "accept",
+  "expected": {
+    "title": "it's here"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "title": "it's here"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
