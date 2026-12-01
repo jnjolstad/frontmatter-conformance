@@ -1,0 +1,12 @@
+{
+  "id": "reject-question-indicator-plain",
+  "description": "Plain value starting with ?",
+  "frontmatter": "x: ?foo\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "x": "?foo"
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
