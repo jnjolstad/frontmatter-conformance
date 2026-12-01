@@ -1,0 +1,15 @@
+{
+  "id": "trailing-comment-plain",
+  "description": "Space-hash starts a comment on a plain value",
+  "frontmatter": "name: x # note\n",
+  "verdict": "accept",
+  "expected": {
+    "name": "x"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "name": "x"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
