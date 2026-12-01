@@ -1,0 +1,15 @@
+{
+  "id": "plain-float-stays-string",
+  "description": "Bare float stays a string",
+  "frontmatter": "version: 1.0\n",
+  "verdict": "accept",
+  "expected": {
+    "version": "1.0"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "version": 1.0
+  },
+  "oracle_policy": "divergent",
+  "divergence": "value_differs"
+}
