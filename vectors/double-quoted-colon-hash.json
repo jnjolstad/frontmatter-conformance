@@ -1,0 +1,15 @@
+{
+  "id": "double-quoted-colon-hash",
+  "description": "Double-quoted value may hold ': ' and ' #'",
+  "frontmatter": "description: \"Use: colon # not comment\"\n",
+  "verdict": "accept",
+  "expected": {
+    "description": "Use: colon # not comment"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "description": "Use: colon # not comment"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
