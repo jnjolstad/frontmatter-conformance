@@ -1,0 +1,17 @@
+{
+  "id": "empty-value",
+  "description": "Key with no value is null",
+  "frontmatter": "name: x\nempty:\n",
+  "verdict": "accept",
+  "expected": {
+    "name": "x",
+    "empty": null
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "name": "x",
+    "empty": null
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
