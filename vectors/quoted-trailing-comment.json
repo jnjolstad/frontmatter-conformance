@@ -1,0 +1,15 @@
+{
+  "id": "quoted-trailing-comment",
+  "description": "Comment after closing quote",
+  "frontmatter": "x: \"v\" # note\n",
+  "verdict": "accept",
+  "expected": {
+    "x": "v"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "x": "v"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
