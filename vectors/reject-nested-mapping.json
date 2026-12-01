@@ -1,0 +1,14 @@
+{
+  "id": "reject-nested-mapping",
+  "description": "Indented mapping under a key",
+  "frontmatter": "meta:\n  name: x\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "meta": {
+      "name": "x"
+    }
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
