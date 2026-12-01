@@ -1,0 +1,17 @@
+{
+  "id": "literal-clip",
+  "description": "Literal block, clip chomping",
+  "frontmatter": "description: |\n  line one\n  line two\nname: x\n",
+  "verdict": "accept",
+  "expected": {
+    "description": "line one\nline two\n",
+    "name": "x"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "description": "line one\nline two\n",
+    "name": "x"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
