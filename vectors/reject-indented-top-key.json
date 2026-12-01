@@ -1,0 +1,12 @@
+{
+  "id": "reject-indented-top-key",
+  "description": "Top-level key with leading indentation",
+  "frontmatter": "  name: x\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "name": "x"
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
