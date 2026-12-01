@@ -1,0 +1,17 @@
+{
+  "id": "folded-single-paragraph",
+  "description": "Folded lines join with spaces",
+  "frontmatter": "d: >\n  one\n  two\n  three\nn: x\n",
+  "verdict": "accept",
+  "expected": {
+    "d": "one two three\n",
+    "n": "x"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "d": "one two three\n",
+    "n": "x"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
