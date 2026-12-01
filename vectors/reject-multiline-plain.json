@@ -1,0 +1,12 @@
+{
+  "id": "reject-multiline-plain",
+  "description": "Multi-line plain scalar",
+  "frontmatter": "x: a\n  b\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "x": "a b"
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
