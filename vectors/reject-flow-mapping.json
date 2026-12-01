@@ -1,0 +1,14 @@
+{
+  "id": "reject-flow-mapping",
+  "description": "Flow mapping",
+  "frontmatter": "meta: {name: x}\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "meta": {
+      "name": "x"
+    }
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
