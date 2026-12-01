@@ -1,0 +1,15 @@
+{
+  "id": "plain-true-stays-string",
+  "description": "Bare true stays a string in the subset",
+  "frontmatter": "enabled: true\n",
+  "verdict": "accept",
+  "expected": {
+    "enabled": "true"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "enabled": true
+  },
+  "oracle_policy": "divergent",
+  "divergence": "value_differs"
+}
