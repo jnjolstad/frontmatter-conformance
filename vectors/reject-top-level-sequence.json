@@ -1,0 +1,13 @@
+{
+  "id": "reject-top-level-sequence",
+  "description": "Frontmatter that is a sequence",
+  "frontmatter": "- a\n- b\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": [
+    "a",
+    "b"
+  ],
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
