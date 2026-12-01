@@ -1,0 +1,11 @@
+{
+  "id": "empty-frontmatter",
+  "description": "Empty frontmatter is an empty mapping in the subset",
+  "frontmatter": "",
+  "verdict": "accept",
+  "expected": {},
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": null,
+  "oracle_policy": "divergent",
+  "divergence": "value_differs"
+}
