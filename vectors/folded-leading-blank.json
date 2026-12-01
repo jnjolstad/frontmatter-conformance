@@ -1,0 +1,17 @@
+{
+  "id": "folded-leading-blank",
+  "description": "Leading blank line in folded block",
+  "frontmatter": "d: >\n\n  a\n  b\nn: x\n",
+  "verdict": "accept",
+  "expected": {
+    "d": "\na b\n",
+    "n": "x"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "d": "\na b\n",
+    "n": "x"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
