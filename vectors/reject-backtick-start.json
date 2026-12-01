@@ -1,0 +1,9 @@
+{
+  "id": "reject-backtick-start",
+  "description": "Reserved indicator at start of plain value (invalid in both)",
+  "frontmatter": "x: `foo\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "reject",
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
