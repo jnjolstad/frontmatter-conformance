@@ -1,0 +1,15 @@
+{
+  "id": "url-value",
+  "description": "Colon without following space is plain",
+  "frontmatter": "homepage: https://example.com/a\n",
+  "verdict": "accept",
+  "expected": {
+    "homepage": "https://example.com/a"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "homepage": "https://example.com/a"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
