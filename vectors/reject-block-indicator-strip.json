@@ -1,0 +1,12 @@
+{
+  "id": "reject-block-indicator-strip",
+  "description": "Literal block with strip chomping",
+  "frontmatter": "d: |-\n  a\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "d": "a"
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
