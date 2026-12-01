@@ -1,0 +1,17 @@
+{
+  "id": "folded-two-blanks",
+  "description": "N blank lines fold to N newlines",
+  "frontmatter": "d: >\n  a\n\n\n  b\nn: x\n",
+  "verdict": "accept",
+  "expected": {
+    "d": "a\n\nb\n",
+    "n": "x"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "d": "a\n\nb\n",
+    "n": "x"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
