@@ -1,0 +1,17 @@
+{
+  "id": "literal-internal-blank",
+  "description": "Literal block keeps internal blank line",
+  "frontmatter": "d: |\n  a\n\n  b\nn: x\n",
+  "verdict": "accept",
+  "expected": {
+    "d": "a\n\nb\n",
+    "n": "x"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "d": "a\n\nb\n",
+    "n": "x"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
