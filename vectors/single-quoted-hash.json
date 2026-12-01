@@ -1,0 +1,15 @@
+{
+  "id": "single-quoted-hash",
+  "description": "Hash inside single quotes is literal",
+  "frontmatter": "x: 'a # b'\n",
+  "verdict": "accept",
+  "expected": {
+    "x": "a # b"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "x": "a # b"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
