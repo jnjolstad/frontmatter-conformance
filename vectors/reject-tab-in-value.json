@@ -1,0 +1,9 @@
+{
+  "id": "reject-tab-in-value",
+  "description": "Tab character",
+  "frontmatter": "x: a\tb\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "reject",
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
