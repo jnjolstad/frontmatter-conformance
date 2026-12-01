@@ -1,0 +1,15 @@
+{
+  "id": "quoted-number-stays-string",
+  "description": "Quoted number is a string in both",
+  "frontmatter": "version: \"3\"\n",
+  "verdict": "accept",
+  "expected": {
+    "version": "3"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "version": "3"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
