@@ -1,0 +1,15 @@
+{
+  "id": "surrounding-spaces",
+  "description": "Surrounding spaces are trimmed",
+  "frontmatter": "name:    spaced   \n",
+  "verdict": "accept",
+  "expected": {
+    "name": "spaced"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "name": "spaced"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
