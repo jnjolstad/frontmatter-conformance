@@ -1,0 +1,13 @@
+{
+  "id": "reject-anchor",
+  "description": "Anchor and alias",
+  "frontmatter": "a: &x 1\nb: *x\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "a": 1,
+    "b": 1
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
