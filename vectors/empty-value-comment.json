@@ -1,0 +1,17 @@
+{
+  "id": "empty-value-comment",
+  "description": "Empty value followed by a comment is null",
+  "frontmatter": "name: x\nempty: # no value\n",
+  "verdict": "accept",
+  "expected": {
+    "name": "x",
+    "empty": null
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "name": "x",
+    "empty": null
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
