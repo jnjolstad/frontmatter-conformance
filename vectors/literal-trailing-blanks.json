@@ -1,0 +1,17 @@
+{
+  "id": "literal-trailing-blanks",
+  "description": "Trailing blank lines dropped (clip)",
+  "frontmatter": "d: |\n  a\n\n\nn: x\n",
+  "verdict": "accept",
+  "expected": {
+    "d": "a\n",
+    "n": "x"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "d": "a\n",
+    "n": "x"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
