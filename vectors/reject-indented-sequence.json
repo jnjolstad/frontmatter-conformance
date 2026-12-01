@@ -1,0 +1,15 @@
+{
+  "id": "reject-indented-sequence",
+  "description": "Indented block sequence under a key",
+  "frontmatter": "tags:\n  - a\n  - b\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "tags": [
+      "a",
+      "b"
+    ]
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
