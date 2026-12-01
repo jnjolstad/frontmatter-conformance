@@ -1,0 +1,12 @@
+{
+  "id": "reject-quoted-key",
+  "description": "Quoted key",
+  "frontmatter": "\"name\": x\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "name": "x"
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
