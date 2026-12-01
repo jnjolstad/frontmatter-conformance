@@ -1,0 +1,17 @@
+{
+  "id": "basic-scalars",
+  "description": "Plain string scalars",
+  "frontmatter": "name: skill-x\ndescription: Does a thing.\n",
+  "verdict": "accept",
+  "expected": {
+    "name": "skill-x",
+    "description": "Does a thing."
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "name": "skill-x",
+    "description": "Does a thing."
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
