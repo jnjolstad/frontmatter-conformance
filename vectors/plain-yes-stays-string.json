@@ -1,0 +1,15 @@
+{
+  "id": "plain-yes-stays-string",
+  "description": "Bare yes stays a string (YAML 1.1 resolves it to bool)",
+  "frontmatter": "flag: yes\n",
+  "verdict": "accept",
+  "expected": {
+    "flag": "yes"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "flag": true
+  },
+  "oracle_policy": "divergent",
+  "divergence": "value_differs"
+}
