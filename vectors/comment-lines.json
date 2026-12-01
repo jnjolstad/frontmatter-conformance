@@ -1,0 +1,17 @@
+{
+  "id": "comment-lines",
+  "description": "Full-line comments are ignored",
+  "frontmatter": "# top comment\nname: x\n# between\ndescription: y\n",
+  "verdict": "accept",
+  "expected": {
+    "name": "x",
+    "description": "y"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "name": "x",
+    "description": "y"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
