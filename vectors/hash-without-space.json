@@ -1,0 +1,15 @@
+{
+  "id": "hash-without-space",
+  "description": "A # not preceded by a space is part of the value",
+  "frontmatter": "tag: a#b\n",
+  "verdict": "accept",
+  "expected": {
+    "tag": "a#b"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "tag": "a#b"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
