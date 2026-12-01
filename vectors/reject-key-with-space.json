@@ -1,0 +1,12 @@
+{
+  "id": "reject-key-with-space",
+  "description": "Key containing a space",
+  "frontmatter": "my key: x\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "my key": "x"
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
