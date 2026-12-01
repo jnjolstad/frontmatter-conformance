@@ -1,0 +1,9 @@
+{
+  "id": "reject-trailing-after-quote",
+  "description": "Content after closing quote (invalid in both)",
+  "frontmatter": "x: \"a\" b\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "reject",
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
