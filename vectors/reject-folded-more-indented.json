@@ -1,0 +1,12 @@
+{
+  "id": "reject-folded-more-indented",
+  "description": "More-indented line inside folded scalar",
+  "frontmatter": "d: >\n  a\n    b\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "d": "a\n  b\n"
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
