@@ -1,0 +1,15 @@
+{
+  "id": "plain-null-stays-string",
+  "description": "Bare null stays a string",
+  "frontmatter": "x: null\n",
+  "verdict": "accept",
+  "expected": {
+    "x": "null"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "x": null
+  },
+  "oracle_policy": "divergent",
+  "divergence": "value_differs"
+}
