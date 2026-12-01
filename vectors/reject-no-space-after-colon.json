@@ -1,0 +1,10 @@
+{
+  "id": "reject-no-space-after-colon",
+  "description": "Missing space after colon (YAML: a bare string, not a mapping)",
+  "frontmatter": "name:x\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": "name:x",
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
