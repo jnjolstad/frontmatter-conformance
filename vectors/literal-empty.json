@@ -1,0 +1,17 @@
+{
+  "id": "literal-empty",
+  "description": "Literal block with no content",
+  "frontmatter": "d: |\nn: x\n",
+  "verdict": "accept",
+  "expected": {
+    "d": "",
+    "n": "x"
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "d": "",
+    "n": "x"
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
