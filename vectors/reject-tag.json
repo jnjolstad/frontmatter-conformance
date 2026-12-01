@@ -1,0 +1,12 @@
+{
+  "id": "reject-tag",
+  "description": "Explicit tag",
+  "frontmatter": "a: !!str 1\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "a": "1"
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
