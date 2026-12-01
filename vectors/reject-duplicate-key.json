@@ -1,0 +1,12 @@
+{
+  "id": "reject-duplicate-key",
+  "description": "Duplicate key (PyYAML silently keeps the last)",
+  "frontmatter": "name: a\nname: b\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "name": "b"
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
