@@ -1,0 +1,12 @@
+{
+  "id": "reject-document-marker",
+  "description": "Document start marker inside frontmatter",
+  "frontmatter": "---\nname: x\n",
+  "verdict": "reject",
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "name": "x"
+  },
+  "oracle_policy": "divergent",
+  "divergence": "flat_stricter"
+}
