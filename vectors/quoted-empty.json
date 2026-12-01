@@ -1,0 +1,15 @@
+{
+  "id": "quoted-empty",
+  "description": "Empty double-quoted string",
+  "frontmatter": "name: \"\"\n",
+  "verdict": "accept",
+  "expected": {
+    "name": ""
+  },
+  "pyyaml_verdict": "accept",
+  "pyyaml_expected": {
+    "name": ""
+  },
+  "oracle_policy": "agree",
+  "divergence": "none"
+}
